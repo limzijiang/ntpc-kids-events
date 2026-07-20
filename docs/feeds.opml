@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>雙北親子活動追蹤 · 情報型 (for 2歲小孩)</title>
+  </head>
+  <body>
+    <outline text="自製雙北親子活動 (爬蟲彙整 · 每日更新)" title="自製雙北親子活動">
+      <outline type="rss" text="雙北親子新活動 (WeKenGo親子+新北行事曆+科教館)" title="雙北親子新活動"
+        xmlUrl="https://limzijiang.github.io/ntpc-kids-events/feed.xml" htmlUrl="https://limzijiang.github.io/ntpc-kids-events/"/>
+    </outline>
+    <outline text="情報型 · 新活動/快閃/展覽 (原生RSS · 已驗證高頻)" title="情報型 · 新活動/快閃/展覽">
+      <outline type="rss" text="桃桃's旅人手札 (展覽/快閃/期間限定)" title="桃桃's旅人手札"
+        xmlUrl="https://momoblog.tw/feed/" htmlUrl="https://momoblog.tw/"/>
+      <outline type="rss" text="妞新聞 (快閃/期間限定展覽·每日更新)" title="妞新聞"
+        xmlUrl="https://www.niusnews.com/feed" htmlUrl="https://www.niusnews.com/"/>
+    </outline>
+    <outline text="新開景點 + 應景玩水 (原生RSS · 偏懶人包但會發新開幕/季節)" title="新開景點 + 應景玩水">
+      <outline type="rss" text="寶寶溫旅行親子生活 (新公園/玩水/新開幕)" title="寶寶溫旅行親子生活"
+        xmlUrl="https://bobowin.blog/feed/" htmlUrl="https://bobowin.blog/"/>
+    </outline>
+  </body>
+</opml>
